@@ -190,7 +190,7 @@ export function App() {
           <details><summary>The {LINES.length} lines it needs</summary><p>{LINES.map((l) => l.label).join(", ")}.</p></details>
         </section>
       </main>
-      <footer>Built by <a href="https://github.com/abhigyanchaturvedi02">Abhigyan Chaturvedi</a>. Scores are screens, not verdicts, and this is not investment advice. <a href="https://github.com/abhigyanchaturvedi02/ledgerlens">Source</a></footer>
+      <footer>Built by <a href="https://github.com/abhigyanchaturvedi02">Abhigyan Chaturvedi</a>. Scores are screens, not verdicts, and this is not investment advice. <a href="https://github.com/abhigyanchaturvedi02/ledgerlens">Source</a> · <a href="privacy/">Privacy</a></footer>
     </>
   );
 }
